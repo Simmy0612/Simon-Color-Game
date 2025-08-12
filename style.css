@@ -1,0 +1,13 @@
+div{
+    height: 100px;
+    width: 400px;
+    border: 2px solid black;
+    position: relative;
+    bottom: -20px;
+}
+
+body{
+    position: fixed;
+    left : 400px;
+    top:100px
+}
